@@ -8,6 +8,7 @@ The Agent Client Protocol (ACP) does for AI agents what the Language Server Prot
 
 * [Official Resources](#official-resources)
 * [Editors & IDEs](#editors--ides)
+* [CLI & TUI](#cli--tui)
 * [Agents](#agents)
 * [Cloud & Hybrid Agents](#cloud--hybrid-agents)
 * [Local & Open-Source Agents](#local--open-source-agents)
@@ -36,6 +37,13 @@ Clients that carry an ACP session beyond the machine it runs on.
 
 * [acpantenna](https://github.com/fboldo/acpantenna) - CLI channel that connects a running ACP agent to a browser or phone over an end-to-end encrypted relay, with Matrix, Discord, Telegram and IRC bridges.
 * [a2acode](https://github.com/kanywst/a2acode) - Serves an ACP agent over the A2A protocol so other agents can call it, with each permission request passed to the remote caller to answer.
+
+## CLI & TUI
+
+Command-line tools and terminal UIs that speak ACP or work with ACP sessions.
+
+* [Taube](https://github.com/lorenzh/taube) - A CLI and skill that starts a subagent in any ACP or CLI-capable coding-agent harness and brings the answer back.
+* [Taube Monitor](https://github.com/lorenzh/taube-monitor) - A live terminal dashboard for local Taube sessions.
 
 ## Agents
 
