@@ -36,6 +36,7 @@ Clients that carry an ACP session beyond the machine it runs on.
 
 * [acpantenna](https://github.com/fboldo/acpantenna) - CLI channel that connects a running ACP agent to a browser or phone over an end-to-end encrypted relay, with Matrix, Discord, Telegram and IRC bridges.
 * [a2acode](https://github.com/kanywst/a2acode) - Serves an ACP agent over the A2A protocol so other agents can call it, with each permission request passed to the remote caller to answer.
+* [Gerdr](https://github.com/gerdr-dev/gerdr) - Open-source (MIT) desktop, browser and phone GUI acting as an ACP client for Gemini CLI, Antigravity CLI, opencode, pi and any ACP agent, alongside Claude Code and Codex, in splits and tabs; the phone app connects over an end-to-end encrypted relay or Tailscale.
 
 ## Agents
 
