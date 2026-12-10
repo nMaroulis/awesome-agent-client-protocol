@@ -38,6 +38,7 @@ Clients that carry an ACP session beyond the machine it runs on.
 * [a2acode](https://github.com/kanywst/a2acode) - Serves an ACP agent over the A2A protocol so other agents can call it, with each permission request passed to the remote caller to answer.
 * [Gerdr](https://github.com/gerdr-dev/gerdr) - Open-source (MIT) desktop, browser and phone GUI acting as an ACP client for Gemini CLI, Antigravity CLI, opencode, pi and any ACP agent, alongside Claude Code and Codex, in splits and tabs; the phone app connects over an end-to-end encrypted relay or Tailscale.
 * [loom](https://github.com/aaen-studios/loom) - Open-source (MIT), self-hosted desktop and iPhone app acting as an ACP client for Claude Code, Codex, OpenCode, Gemini CLI and other agents it installs from the ACP Registry; agents can answer with charts, tables, forms and small tools drawn natively, and the phone reaches a desktop instance end to end over Wi-Fi or Tailscale, or a server over TLS.
+* [Verre](https://github.com/EveningStudy/verre) - Open-source (MIT) ~14 MB native Rust and Tauri 2 desktop and headless web (`verre serve`) ACP client for 20+ ACP agents alongside Claude Code and Codex, with zero prompt/MCP injection, per-thread raw JSON wire logs, side-by-side linked child sessions, and private mobile remote approvals over LAN or Tailscale.
 
 ## Agents
 
