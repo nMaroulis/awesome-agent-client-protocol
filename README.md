@@ -8,6 +8,7 @@ The Agent Client Protocol (ACP) does for AI agents what the Language Server Prot
 
 * [Official Resources](#official-resources)
 * [Editors & IDEs](#editors--ides)
+* [CLI & TUI](#cli--tui)
 * [Agents](#agents)
 * [Cloud & Hybrid Agents](#cloud--hybrid-agents)
 * [Local & Open-Source Agents](#local--open-source-agents)
@@ -39,6 +40,13 @@ Clients that carry an ACP session beyond the machine it runs on.
 * [Gerdr](https://github.com/gerdr-dev/gerdr) - Open-source (MIT) desktop, browser and phone GUI acting as an ACP client for Gemini CLI, Antigravity CLI, opencode, pi and any ACP agent, alongside Claude Code and Codex, in splits and tabs; the phone app connects over an end-to-end encrypted relay or Tailscale.
 * [loom](https://github.com/aaen-studios/loom) - Open-source (MIT), self-hosted desktop and iPhone app acting as an ACP client for Claude Code, Codex, OpenCode, Gemini CLI and other agents it installs from the ACP Registry; agents can answer with charts, tables, forms and small tools drawn natively, and the phone reaches a desktop instance end to end over Wi-Fi or Tailscale, or a server over TLS.
 * [Verre](https://github.com/EveningStudy/verre) - Open-source (MIT) ~14 MB native Rust and Tauri 2 desktop and headless web (`verre serve`) ACP client for 20+ ACP agents alongside Claude Code and Codex, with zero prompt/MCP injection, per-thread raw JSON wire logs, side-by-side linked child sessions, and private mobile remote approvals over LAN or Tailscale.
+
+## CLI & TUI
+
+Command-line tools and terminal UIs that speak ACP or work with ACP sessions.
+
+* [Taube](https://github.com/lorenzh/taube) - A CLI and skill that starts a subagent in any ACP or CLI-capable coding-agent harness and brings the answer back.
+* [Taube Monitor](https://github.com/lorenzh/taube-monitor) - A live terminal dashboard for local Taube sessions.
 
 ## Agents
 
