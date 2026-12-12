@@ -8,6 +8,7 @@ The Agent Client Protocol (ACP) does for AI agents what the Language Server Prot
 
 * [Official Resources](#official-resources)
 * [Editors & IDEs](#editors--ides)
+* [Clients & Surfaces](#clients--surfaces)
 * [Agents](#agents)
 * [Cloud & Hybrid Agents](#cloud--hybrid-agents)
 * [Local & Open-Source Agents](#local--open-source-agents)
@@ -39,6 +40,12 @@ Clients that carry an ACP session beyond the machine it runs on.
 * [Gerdr](https://github.com/gerdr-dev/gerdr) - Open-source (MIT) desktop, browser and phone GUI acting as an ACP client for Gemini CLI, Antigravity CLI, opencode, pi and any ACP agent, alongside Claude Code and Codex, in splits and tabs; the phone app connects over an end-to-end encrypted relay or Tailscale.
 * [loom](https://github.com/aaen-studios/loom) - Open-source (MIT), self-hosted desktop and iPhone app acting as an ACP client for Claude Code, Codex, OpenCode, Gemini CLI and other agents it installs from the ACP Registry; agents can answer with charts, tables, forms and small tools drawn natively, and the phone reaches a desktop instance end to end over Wi-Fi or Tailscale, or a server over TLS.
 * [Verre](https://github.com/EveningStudy/verre) - Open-source (MIT) ~14 MB native Rust and Tauri 2 desktop and headless web (`verre serve`) ACP client for 20+ ACP agents alongside Claude Code and Codex, with zero prompt/MCP injection, per-thread raw JSON wire logs, side-by-side linked child sessions, and private mobile remote approvals over LAN or Tailscale.
+
+## Clients & Surfaces
+
+Non-editor ACP clients — the surfaces you run and supervise agents in.
+
+* [Zooid](https://zooid.dev/) - A self-hostable team-chat surface (Slack alternative on Matrix) where any ACP agent runs as a supervised, first-class teammate, with approval cards, live tool calls, and shared plans. ([GitHub](https://github.com/zooid-ai/zooid), MIT)
 
 ## Agents
 
