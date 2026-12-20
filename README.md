@@ -51,6 +51,7 @@ Autonomous coding assistants that implement the ACP server specification.
 * [Gemini CLI](https://github.com/agentclientprotocol/registry) - Google's reference implementation showing the full potential of ACP agent integration.
 * [Augment Code](https://www.augmentcode.com/) - High-performance AI agent built for enterprise codebases.
 * [Mistral Vibe](https://mistral.ai/) - An AI coding agent powered by state-of-the-art Mistral coding models.
+* [Kit](https://github.com/speakeasy-api/kit) - Rust coding agent that serves ACP over stdio with `kit acp` and can delegate subtasks to other ACP agents.
 
 ### Local & Open-Source Agents
 
