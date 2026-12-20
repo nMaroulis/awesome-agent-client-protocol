@@ -80,6 +80,7 @@ ACP and MCP are designed to work together. Use ACP to connect the Agent to the I
 
 * [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) - The open standard that allows ACP agents to securely access external data sources and tools.
 * [MCP Servers Directory](https://github.com/modelcontextprotocol/servers) - A repository of pre-built MCP tools (GitHub, Postgres, Slack, Google Drive) that can be exposed to your ACP agents.
+* [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
