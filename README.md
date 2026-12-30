@@ -52,6 +52,7 @@ Autonomous coding assistants that implement the ACP server specification.
 * [Augment Code](https://www.augmentcode.com/) - High-performance AI agent built for enterprise codebases.
 * [Mistral Vibe](https://mistral.ai/) - An AI coding agent powered by state-of-the-art Mistral coding models.
 * [Kit](https://github.com/speakeasy-api/kit) - Rust coding agent that serves ACP over stdio with `kit acp` and can delegate subtasks to other ACP agents.
+* [IQ Son Coder](https://github.com/iqsonai/iqson-coder) - Terminal coding agent that serves ACP over stdio with `iqson acp`, with Auto, Ask and Plan modes, a model picker and session history shared with the terminal.
 
 ### Local & Open-Source Agents
 
