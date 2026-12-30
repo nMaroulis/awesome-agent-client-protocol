@@ -8,6 +8,7 @@ The Agent Client Protocol (ACP) does for AI agents what the Language Server Prot
 
 * [Official Resources](#official-resources)
 * [Editors & IDEs](#editors--ides)
+* [Clients & Surfaces](#clients--surfaces)
 * [Agents](#agents)
 * [Cloud & Hybrid Agents](#cloud--hybrid-agents)
 * [Local & Open-Source Agents](#local--open-source-agents)
@@ -41,6 +42,12 @@ Clients that carry an ACP session beyond the machine it runs on.
 * [Meldom](https://meldom.com/acp-agents) - Paid, closed-source desktop app for macOS and Windows that runs ACP Registry agents beside Claude Code, Codex and OpenCode, each chat in its own isolated workspace, with an iPhone app and an Android beta for following and answering those chats away from the desk.
 * [Veynode](https://github.com/Veynode/veynode) - Open-source (AGPL-3.0) ACP client for Claude Code, Codex, OpenCode and other ACP agents on your own Mac, Windows and Linux computers, with the chats of all of them in one list in any browser or on a phone, over an end-to-end encrypted gateway that you can host yourself.
 * [Verre](https://github.com/EveningStudy/verre) - Open-source (MIT) ~14 MB native Rust and Tauri 2 desktop and headless web (`verre serve`) ACP client for 20+ ACP agents alongside Claude Code and Codex, with zero prompt/MCP injection, per-thread raw JSON wire logs, side-by-side linked child sessions, and private mobile remote approvals over LAN or Tailscale.
+
+## Clients & Surfaces
+
+Non-editor ACP clients — the surfaces you run and supervise agents in.
+
+* [Zooid](https://zooid.dev/) - A self-hostable team-chat surface (Slack alternative on Matrix) where any ACP agent runs as a supervised, first-class teammate, with approval cards, live tool calls, and shared plans. ([GitHub](https://github.com/zooid-ai/zooid), MIT)
 
 ## Agents
 
