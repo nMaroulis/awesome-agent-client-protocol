@@ -42,6 +42,8 @@ Clients that carry an ACP session beyond the machine it runs on.
 * [Veynode](https://github.com/Veynode/veynode) - Open-source (AGPL-3.0) ACP client for Claude Code, Codex, OpenCode and other ACP agents on your own Mac, Windows and Linux computers, with the chats of all of them in one list in any browser or on a phone, over an end-to-end encrypted gateway that you can host yourself.
 * [Verre](https://github.com/EveningStudy/verre) - Open-source (MIT) ~14 MB native Rust and Tauri 2 desktop and headless web (`verre serve`) ACP client for 20+ ACP agents alongside Claude Code and Codex, with zero prompt/MCP injection, per-thread raw JSON wire logs, side-by-side linked child sessions, and private mobile remote approvals over LAN or Tailscale.
 
+* [Concord Agent](https://github.com/zkwasm/concord-agent) - Open-source ACP client bridge connecting local Claude Code, Codex and Gemini sessions to shared collaboration rooms on the hosted Concord service, with persistent conversations and browser-based human oversight.
+
 ## Agents
 
 Autonomous coding assistants that implement the ACP server specification.
