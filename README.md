@@ -53,6 +53,7 @@ Autonomous coding assistants that implement the ACP server specification.
 * [Augment Code](https://www.augmentcode.com/) - High-performance AI agent built for enterprise codebases.
 * [Mistral Vibe](https://mistral.ai/) - An AI coding agent powered by state-of-the-art Mistral coding models.
 * [Kit](https://github.com/speakeasy-api/kit) - Rust coding agent that serves ACP over stdio with `kit acp` and can delegate subtasks to other ACP agents.
+* [Saetta AI Code](https://github.com/saettaai/saetta-ai-code) - Closed-source coding agent for the terminal and editors. Runs as an ACP agent over stdio via `saettaai acp`, with saved sessions and a sign-in from the editor.
 
 ### Local & Open-Source Agents
 
