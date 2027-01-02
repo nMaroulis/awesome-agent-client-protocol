@@ -69,6 +69,7 @@ Agents designed to run locally, prioritizing privacy and local LLM inference (Ol
 * [ZenCODE](https://github.com/gerardogrisolini/ZenCODE) - Native-Swift coding agent in a single binary with no Node runtime (macOS, Linux, WSL, Raspberry Pi); any OpenAI-compatible provider or a ChatGPT/Claude subscription, with parallel sub-agents on a task graph. Runs as an ACP agent over stdio via `zen --acp`, including in Xcode 27.
 * [Piⁿ](https://github.com/zhexusun10/Pi-n) - MIT-licensed coding workbench built on Pi. Enable ACP access and launch [`pi-n-acp`](https://github.com/zhexusun10/Pi-n/blob/main/docs/t3-code.md) over stdio to use a single Pi session or run independent tasks in parallel from T3 Code, even with the workbench closed.
 * [freehand-acp-bridge](https://github.com/ashfsdd/freehand-acp-bridge) - MIT-licensed ACP stdio bridge that lets DS Bot and other ACP clients use the native Windows FreeHand CLI (no WSL needed), with a live model picker, resumable sessions and cancel handling.
+* [bihius/omp-mistral-acp](https://github.com/bihius/omp-mistral-acp) - Native Oh My Pi (`omp`) provider extension that bridges host tools to `vibe-acp` over loopback HTTP MCP with 50s detach/cancel handling for long tool calls.
 
 ## Frameworks & SDKs
 
